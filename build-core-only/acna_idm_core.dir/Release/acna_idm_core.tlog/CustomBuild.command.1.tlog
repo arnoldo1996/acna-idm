@@ -1,0 +1,10 @@
+^C:\USERS\ARNOLD CHINAKA\DOCUMENTS\VST DEV\ACNA IDM\CMAKELISTS.TXT
+setlocal
+"C:\Program Files\CMake\bin\cmake.exe" "-SC:/Users/Arnold Chinaka/Documents/VST DEV/ACNA IDM" "-BC:/Users/Arnold Chinaka/Documents/VST DEV/ACNA IDM/build-core-only" --check-stamp-file "C:/Users/Arnold Chinaka/Documents/VST DEV/ACNA IDM/build-core-only/CMakeFiles/generate.stamp"
+if %errorlevel% neq 0 goto :cmEnd
+:cmEnd
+endlocal & call :cmErrorLevel %errorlevel% & goto :cmDone
+:cmErrorLevel
+exit /b %1
+:cmDone
+if %errorlevel% neq 0 goto :VCEnd

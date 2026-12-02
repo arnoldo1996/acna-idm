@@ -1,0 +1,13 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<Project ToolsVersion="17.0" xmlns="http://schemas.microsoft.com/developer/msbuild/2003">
+  <ItemGroup>
+    <CustomBuild Include="C:\Users\Arnold Chinaka\Documents\VST DEV\ACNA IDM\build-core-only\CMakeFiles\066c7db615ef615325dab827fa324f6c\generate.stamp.rule">
+      <Filter>CMake Rules</Filter>
+    </CustomBuild>
+  </ItemGroup>
+  <ItemGroup>
+    <Filter Include="CMake Rules">
+      <UniqueIdentifier>{16086BD9-D697-329B-970E-4EFDEA3ECF01}</UniqueIdentifier>
+    </Filter>
+  </ItemGroup>
+</Project>

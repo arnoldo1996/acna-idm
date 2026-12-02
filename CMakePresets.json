@@ -1,0 +1,59 @@
+{
+  "version": 6,
+  "cmakeMinimumRequired": {
+    "major": 3,
+    "minor": 22,
+    "patch": 0
+  },
+  "configurePresets": [
+    {
+      "name": "windows-release",
+      "displayName": "Windows x64 Release (Visual Studio 2022)",
+      "generator": "Visual Studio 17 2022",
+      "architecture": "x64",
+      "binaryDir": "${sourceDir}/build",
+      "cacheVariables": {
+        "CMAKE_BUILD_TYPE": "Release",
+        "ACNA_IDM_BUILD_PLUGIN": "ON",
+        "ACNA_IDM_BUILD_TESTS": "ON",
+        "ACNA_IDM_BUILD_TOOLS": "ON"
+      }
+    },
+    {
+      "name": "windows-core",
+      "displayName": "Windows x64 core only (no JUCE)",
+      "generator": "Visual Studio 17 2022",
+      "architecture": "x64",
+      "binaryDir": "${sourceDir}/build-core-only",
+      "cacheVariables": {
+        "CMAKE_BUILD_TYPE": "Release",
+        "ACNA_IDM_BUILD_PLUGIN": "OFF",
+        "ACNA_IDM_BUILD_TESTS": "ON",
+        "ACNA_IDM_BUILD_TOOLS": "ON"
+      }
+    }
+  ],
+  "buildPresets": [
+    {
+      "name": "windows-release",
+      "configurePreset": "windows-release",
+      "configuration": "Release",
+      "targets": [
+        "AcnaIdm_Standalone",
+        "AcnaIdm_VST3",
+        "AcnaIdmTests",
+        "AcnaIdmRender"
+      ]
+    }
+  ],
+  "testPresets": [
+    {
+      "name": "windows-release",
+      "configurePreset": "windows-release",
+      "configuration": "Release",
+      "output": {
+        "outputOnFailure": true
+      }
+    }
+  ]
+}

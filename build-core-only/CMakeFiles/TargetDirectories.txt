@@ -1,0 +1,7 @@
+C:/Users/Arnold Chinaka/Documents/VST DEV/ACNA IDM/build-core-only/CMakeFiles/acna_plaits_dsp.dir
+C:/Users/Arnold Chinaka/Documents/VST DEV/ACNA IDM/build-core-only/CMakeFiles/acna_idm_core.dir
+C:/Users/Arnold Chinaka/Documents/VST DEV/ACNA IDM/build-core-only/CMakeFiles/AcnaIdmTests.dir
+C:/Users/Arnold Chinaka/Documents/VST DEV/ACNA IDM/build-core-only/CMakeFiles/AcnaIdmRender.dir
+C:/Users/Arnold Chinaka/Documents/VST DEV/ACNA IDM/build-core-only/CMakeFiles/RUN_TESTS.dir
+C:/Users/Arnold Chinaka/Documents/VST DEV/ACNA IDM/build-core-only/CMakeFiles/ALL_BUILD.dir
+C:/Users/Arnold Chinaka/Documents/VST DEV/ACNA IDM/build-core-only/CMakeFiles/ZERO_CHECK.dir

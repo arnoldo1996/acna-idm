@@ -1,0 +1,67 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<Project ToolsVersion="17.0" xmlns="http://schemas.microsoft.com/developer/msbuild/2003">
+  <ItemGroup>
+    <ClCompile Include="C:\Users\Arnold Chinaka\Documents\VST DEV\ACNA IDM\Source\Core\IdmTypes.cpp">
+      <Filter>Source Files</Filter>
+    </ClCompile>
+    <ClCompile Include="C:\Users\Arnold Chinaka\Documents\VST DEV\ACNA IDM\Source\Core\ModelCatalog.cpp">
+      <Filter>Source Files</Filter>
+    </ClCompile>
+    <ClCompile Include="C:\Users\Arnold Chinaka\Documents\VST DEV\ACNA IDM\Source\Core\Pattern.cpp">
+      <Filter>Source Files</Filter>
+    </ClCompile>
+    <ClCompile Include="C:\Users\Arnold Chinaka\Documents\VST DEV\ACNA IDM\Source\Core\Sample.cpp">
+      <Filter>Source Files</Filter>
+    </ClCompile>
+    <ClCompile Include="C:\Users\Arnold Chinaka\Documents\VST DEV\ACNA IDM\Source\Core\Sequencer.cpp">
+      <Filter>Source Files</Filter>
+    </ClCompile>
+    <ClCompile Include="C:\Users\Arnold Chinaka\Documents\VST DEV\ACNA IDM\Source\Core\Song.cpp">
+      <Filter>Source Files</Filter>
+    </ClCompile>
+    <ClCompile Include="C:\Users\Arnold Chinaka\Documents\VST DEV\ACNA IDM\Source\DSP\PlaitsAdapter.cpp">
+      <Filter>Source Files</Filter>
+    </ClCompile>
+    <ClCompile Include="C:\Users\Arnold Chinaka\Documents\VST DEV\ACNA IDM\Source\DSP\VoiceInstance.cpp">
+      <Filter>Source Files</Filter>
+    </ClCompile>
+    <ClCompile Include="C:\Users\Arnold Chinaka\Documents\VST DEV\ACNA IDM\Source\Engine\Engines\AnalogDrumVoice.cpp">
+      <Filter>Source Files</Filter>
+    </ClCompile>
+    <ClCompile Include="C:\Users\Arnold Chinaka\Documents\VST DEV\ACNA IDM\Source\Engine\Engines\CustomVoice.cpp">
+      <Filter>Source Files</Filter>
+    </ClCompile>
+    <ClCompile Include="C:\Users\Arnold Chinaka\Documents\VST DEV\ACNA IDM\Source\Engine\Engines\DigitalVoice.cpp">
+      <Filter>Source Files</Filter>
+    </ClCompile>
+    <ClCompile Include="C:\Users\Arnold Chinaka\Documents\VST DEV\ACNA IDM\Source\Engine\Engines\FmVoice.cpp">
+      <Filter>Source Files</Filter>
+    </ClCompile>
+    <ClCompile Include="C:\Users\Arnold Chinaka\Documents\VST DEV\ACNA IDM\Source\Engine\Engines\GranularVoice.cpp">
+      <Filter>Source Files</Filter>
+    </ClCompile>
+    <ClCompile Include="C:\Users\Arnold Chinaka\Documents\VST DEV\ACNA IDM\Source\Engine\Engines\PluckVoice.cpp">
+      <Filter>Source Files</Filter>
+    </ClCompile>
+    <ClCompile Include="C:\Users\Arnold Chinaka\Documents\VST DEV\ACNA IDM\Source\Engine\Engines\SamplerVoice.cpp">
+      <Filter>Source Files</Filter>
+    </ClCompile>
+    <ClCompile Include="C:\Users\Arnold Chinaka\Documents\VST DEV\ACNA IDM\Source\Engine\Engines\WavetableVoice.cpp">
+      <Filter>Source Files</Filter>
+    </ClCompile>
+    <ClCompile Include="C:\Users\Arnold Chinaka\Documents\VST DEV\ACNA IDM\Source\Engine\MasterFx.cpp">
+      <Filter>Source Files</Filter>
+    </ClCompile>
+    <ClCompile Include="C:\Users\Arnold Chinaka\Documents\VST DEV\ACNA IDM\Source\Engine\GrooveEngine.cpp">
+      <Filter>Source Files</Filter>
+    </ClCompile>
+  </ItemGroup>
+  <ItemGroup>
+    <CustomBuild Include="C:\Users\Arnold Chinaka\Documents\VST DEV\ACNA IDM\CMakeLists.txt" />
+  </ItemGroup>
+  <ItemGroup>
+    <Filter Include="Source Files">
+      <UniqueIdentifier>{AA7D034D-8368-32E1-98BE-95ED54FC036B}</UniqueIdentifier>
+    </Filter>
+  </ItemGroup>
+</Project>
