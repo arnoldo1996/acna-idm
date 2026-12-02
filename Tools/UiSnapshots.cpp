@@ -11,6 +11,9 @@
 #include "UI/HelpOverlay.h"
 #include "UI/MainComponent.h"
 #include "UI/PresetBrowser.h"
+#include "UI/SampleEditor.h"
+#include "UI/SongEditor.h"
+#include "Core/Song.h"
 
 namespace {
 
@@ -45,10 +48,19 @@ bool writeSnapshot(juce::Component& component, const juce::String& fileName) {
 
 }  // namespace
 
-int main() {
+int main(int argc, char** argv) {
   juce::ScopedJuceInitialiser_GUI juceInitialiser;
 
   AcnaIdmAudioProcessor processor;
+
+  if (argc > 1) {
+    juce::String error;
+    if (processor.loadSampleFile(juce::File(juce::String(argv[1])), error)) {
+      processor.autoSliceSample();
+    } else {
+      std::fprintf(stderr, "Could not load sample: %s\n", error.toRawUTF8());
+    }
+  }
 
   acna::idm::ui::PresetBrowserComponent browser(processor);
   browser.setSize(900, 580);
@@ -68,6 +80,30 @@ int main() {
   main.setSize(1440, 900);
   main.setVisible(true);
   if (!writeSnapshot(main, "docs/ui-engines.png")) {
+    return 1;
+  }
+
+  acna::idm::ui::SampleEditorComponent sample(processor);
+  sample.setSize(1180, 800);
+  sample.setVisible(true);
+  if (!writeSnapshot(sample, "docs/sample-loaded.png")) {
+    return 1;
+  }
+
+  auto& song = processor.songs();
+  song.clear();
+  song.setCount(4);
+  for (int i = 0; i < 4; ++i) {
+    acna::idm::SongSection section;
+    section.pattern = i;
+    section.repeats = 1;
+    song.setSection(i, section);
+  }
+
+  acna::idm::ui::SongEditorComponent songEditor(processor);
+  songEditor.setSize(1440, 900);
+  songEditor.setVisible(true);
+  if (!writeSnapshot(songEditor, "docs/song-lab.png")) {
     return 1;
   }
   return 0;

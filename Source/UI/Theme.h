@@ -14,13 +14,13 @@ inline  juce::Colour line{0xff22312b};
 inline  juce::Colour lineBright{0xff33483e};
 inline  juce::Colour text{0xffdce9e2};
 inline  juce::Colour dim{0xff7b9086};
-inline const juce::Colour acid{0xffc8ff4d};
-inline const juce::Colour cyan{0xff4be8d6};
-inline const juce::Colour magenta{0xffff4f87};
-inline const juce::Colour amber{0xffffb454};
-inline const juce::Colour violet{0xffa78bfa};
-inline const juce::Colour red{0xffff5d5d};
-inline const juce::Colour blue{0xff6fa8ff};
+inline juce::Colour acid{0xffc8ff4d};
+inline juce::Colour cyan{0xff4be8d6};
+inline juce::Colour magenta{0xffff4f87};
+inline juce::Colour amber{0xffffb454};
+inline juce::Colour violet{0xffa78bfa};
+inline juce::Colour red{0xffff5d5d};
+inline juce::Colour blue{0xff6fa8ff};
 inline  juce::Colour white{0xfff2fff9};
 }  // namespace Col
 
@@ -87,6 +87,13 @@ inline void refreshBrandPalette()
     Col::text = p.text;
     Col::dim = p.textMuted;
     Col::white = p.text;
+    Col::acid = p.accent;
+    Col::cyan = p.secondary;
+    Col::magenta = p.secondarySoft;
+    Col::amber = p.warning;
+    Col::violet = p.secondaryDim;
+    Col::red = p.danger;
+    Col::blue = p.secondary;
 }
 
 inline struct BrandThemeInit
@@ -99,4 +106,5 @@ inline struct BrandThemeInit
     }
 } brandThemeInit;
 }  // namespace acna::idm::ui
+
 
